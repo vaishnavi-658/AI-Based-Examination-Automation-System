@@ -1,0 +1,6 @@
+{
+  "name": "AI Examination System",
+  "description": "AI-based examination automation platform featuring unified role-based login for Admin, Faculty, and Student modules with AI question generation, live AI proctoring, and automated evaluation.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
